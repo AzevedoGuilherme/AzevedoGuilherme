@@ -1,0 +1,732 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10151e"><title>Atlas Estelar | MU DARK</title><meta name="description" content="Catálogo pessoal de habilidades e constelações."><style>
+:root{color-scheme:dark;--bg:#0d1119;--panel:#151c27;--line:#2b3546;--muted:#a6afc0;--text:#f0f2f6;--gold:#e5bd7d;--accent:#e5bd7d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif;display:grid;grid-template-columns:254px 1fr;min-height:100vh}aside{position:sticky;top:0;height:100vh;padding:30px 20px 20px;background:#101722;border-right:1px solid var(--line);display:flex;flex-direction:column}.brand{display:flex;gap:12px;align-items:center;line-height:1.3}.brand b{font-size:15px;letter-spacing:.075em}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:.07em;margin-top:5px}.sigil{color:var(--gold);font-size:37px;line-height:1}.navlabel,.eyebrow{color:var(--muted);font-size:12px;letter-spacing:.13em;font-weight:650}.navlabel{margin:45px 0 12px}nav{display:grid;gap:8px}nav button{text-align:left;background:transparent;border:1px solid transparent;border-radius:9px;color:var(--muted);padding:13px;font-size:15px}nav button.active{color:var(--accent);background:#202a39;border-color:#38465a}nav button span{margin-right:10px}.sidebottom{margin-top:auto;display:grid;gap:10px}.sidebottom small{color:var(--muted);font-size:12px}main{padding:44px clamp(20px,5vw,70px);max-width:1500px;width:100%;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:30px}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,5vw,68px);line-height:1.05;margin:15px 0 10px;letter-spacing:-.045em;color:var(--accent)}p{margin:0;color:var(--muted)}button,input,textarea{font:inherit}button{cursor:pointer;border-radius:8px;padding:10px 14px;transition:.15s}button:hover{filter:brightness(1.2)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.quiet{background:#1b2431;color:var(--text);border:1px solid var(--line);font-size:14px}.primary{background:var(--accent);color:#111821;border:0;font-weight:700}.build{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.build strong{display:block;margin-top:4px;font-weight:600}.modes{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}.modes button{border:none;border-radius:0;background:transparent;color:var(--muted);font-size:13px;white-space:nowrap}.modes button.active{background:#334057;color:#fff}#slots{display:flex;gap:7px;justify-content:flex-end;flex-wrap:wrap}.slot{display:grid;place-items:center;border:1px dashed #47556a;width:39px;height:39px;border-radius:9px;color:var(--muted);background:#111823}.slot.filled{border:1px solid var(--accent);color:var(--accent);background:#263044}.toolbar{display:flex;gap:10px;align-items:center;margin:30px 0 16px;flex-wrap:wrap}h2{font-size:21px;margin:0}.toolbar h2{margin-right:auto}.toolbar h2 span{color:var(--muted);font-size:14px;font-weight:400}input,textarea{width:100%;background:#0e1520;border:1px solid #3a4658;border-radius:8px;padding:11px;color:var(--text)}#search{max-width:230px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:12px;min-height:222px;padding:19px;display:flex;flex-direction:column;gap:9px}.skill.selected{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.skill-top{display:flex;align-items:center;justify-content:space-between}.glyph{display:grid;place-items:center;width:44px;height:44px;border:1px solid #485263;border-radius:10px;background:#202a38;color:var(--accent);font-size:23px}.tag{color:var(--muted);font-size:12px}.skill h3{font-size:19px;letter-spacing:-.025em;margin:5px 0 0;line-height:1.25}.skill p{font-size:14px;line-height:1.4}.levels{display:flex;gap:4px;margin-top:auto}.levels span{width:22px;height:6px;background:#384255;border-radius:2px}.levels span.ok{background:var(--accent)}.levels span:last-child{margin-left:5px;border:1px solid #667386;background:transparent}.levels span:last-child.ok{background:var(--accent)}.card-actions{display:flex;gap:8px;margin-top:9px}.card-actions button{flex:1;font-size:13px;padding:8px 6px}.card-actions .active{border-color:var(--accent);color:var(--accent)}.notice{margin:25px 0 0;font-size:14px;border-left:2px solid var(--accent);padding-left:14px}dialog{max-width:min(620px,95vw);width:100%;max-height:92vh;background:#151e2b;color:var(--text);border:1px solid #435064;border-radius:16px;padding:25px;overflow:auto}dialog::backdrop{background:#070a10cb}dialog form{display:grid;gap:14px}.dialoghead{display:flex;justify-content:space-between;align-items:center;gap:15px}.dialoghead h2{margin-top:7px}label{display:grid;gap:7px;color:var(--muted);font-size:14px}#levels{display:grid;gap:8px}.level{display:grid;grid-template-columns:95px 1fr;gap:10px;align-items:center}.check{display:flex;align-items:center;gap:10px}.check input{width:20px;height:20px}.actions{display:flex;justify-content:flex-end;gap:10px}h3{margin:0}.sub{font-size:14px}#toast{position:fixed;bottom:20px;right:20px;background:#303e51;border:1px solid #485c77;padding:12px 18px;border-radius:9px;display:none;z-index:10;max-width:calc(100vw - 40px)}@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.build{grid-template-columns:auto 1fr}#slots{grid-column:1/-1;justify-content:flex-start}.modes{justify-self:end}}@media(max-width:700px){body{display:block}aside{position:static;height:auto;padding:18px;border-right:0;border-bottom:1px solid var(--line)}.navlabel{margin:20px 0 8px}nav{display:flex;overflow:auto}nav button{white-space:nowrap;padding:10px}.sidebottom{display:flex;flex-wrap:wrap;margin-top:12px}.sidebottom small{width:100%}.sidebottom button{font-size:12px;padding:7px 10px}main{padding:24px 17px}header{align-items:flex-start}header .quiet{font-size:12px;padding:8px}h1{font-size:42px}.build{gap:10px}.cards{gap:10px}.skill{padding:13px;min-height:215px}.skill h3{font-size:17px}.tag{font-size:11px}.card-actions{flex-direction:column}.toolbar h2{width:100%}#search{max-width:none;flex:1;min-width:0}.level{grid-template-columns:75px 1fr}}@media(max-width:360px){.cards{grid-template-columns:1fr}}
+.palace{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.type{font-size:13px;color:var(--accent)}.summary{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.skillmeta{display:flex;flex-wrap:wrap;gap:5px 10px;color:var(--muted);font-size:12px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}.skill{min-height:310px}.detailmeta{display:grid;grid-template-columns:1fr 1fr 90px;gap:8px}.statrow{display:grid;grid-template-columns:1.8fr 1fr;gap:8px;margin-bottom:6px}#bonuses{display:grid;gap:8px}@media(max-width:700px){.detailmeta{grid-template-columns:1fr 1fr}.detailmeta label:last-child{grid-column:1/-1}.skill{min-height:320px}.summary{-webkit-line-clamp:5}}
+.build-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:14px 0 0}.build-entry{display:flex;align-items:center;gap:9px;border:1px solid var(--line);background:#121a26;border-radius:9px;padding:10px}.build-glyph{font-size:20px;color:var(--accent)}.build-entry div{flex:1;min-width:0}.build-entry strong{font-size:14px;display:block;line-height:1.2}.build-entry small{font-size:12px;color:var(--muted);display:block;margin-top:3px}.build-entry button{padding:6px 10px;font-size:12px}.build-empty{font-size:14px;grid-column:1/-1}@media(max-width:900px){.build-list{grid-template-columns:1fr}}
+
+</style></head><body>
+<aside><div class="brand"><span class="sigil">✦</span><div><b>ATLAS ESTELAR</b><small>MU DARK · COMPÊNDIO PESSOAL</small></div></div><p class="navlabel">PANTEÕES</p><nav id="nav"></nav><div class="sidebottom"><button id="importBtn" class="quiet">Importar base JSON</button><button id="exportBtn" class="quiet">Exportar base JSON</button><input hidden type="file" id="file" accept=".json,application/json"><small>Dados editados salvos neste navegador.</small></div></aside>
+<main><header><div><span class="eyebrow">CONSTELAÇÕES / CATÁLOGO</span><h1 id="title"></h1><p id="subtitle"></p></div><button id="resetBuild" class="quiet">Limpar seleção</button></header>
+<section class="build"><div><span class="eyebrow">BUILD ATIVA</span><strong id="count"></strong></div><div class="modes"><button data-mode="3">3 habilidades</button><button data-mode="6">6 habilidades</button></div><div id="slots"></div></section><section id="buildList" class="build-list" aria-label="Habilidades da build"></section>
+<div class="toolbar"><h2>Habilidades <span id="total"></span></h2><input id="search" type="search" placeholder="Buscar habilidade…" aria-label="Buscar habilidade"><button id="addSkill" class="quiet">+ Habilidade</button></div><section id="cards" class="cards"></section><p id="note" class="notice"></p></main>
+<dialog id="detail"><form id="editor"><div class="dialoghead"><div><span class="eyebrow">FICHA DA HABILIDADE</span><h2 id="modalTitle"></h2></div><button type="button" id="close" class="quiet" aria-label="Fechar">✕</button></div><label>Nome<input id="name" required></label><div class="detailmeta"><label>Palácio<input id="palace"></label><label>Tipo<input id="type"></label><label>Recarga<input id="wait"></label></div><label>Efeito base<textarea id="base" rows="4"></textarea></label><h3>Atributos do palácio</h3><div id="stats"></div><h3>Melhorias</h3><div id="levels"></div><h3>Bônus por ponto</h3><div id="bonuses"></div><label class="check"><input type="checkbox" id="extra"> Estágio adicional ativado na build</label><label>Estágio adicional (não documentado na base)<textarea id="extraEffect" rows="2"></textarea></label><label>Observações / fonte<textarea id="noteField" rows="2"></textarea></label><p id="status" class="sub"></p><div class="actions"><button type="button" class="quiet" id="cancel">Cancelar</button><button type="submit" class="primary">Salvar ficha</button></div></form></dialog><div id="toast" role="status"></div><script>
+window.ATLAS_SOURCE = {
+  "title": "Atlas Estelar",
+  "section": "Panteão",
+  "galaxies": [
+    {
+      "id": "solar",
+      "name": "Solar Galaxy",
+      "skills": [
+        {
+          "id": "solar-1",
+          "name": "Pesquisa de Veneno Mortal",
+          "palace": "Deus da Batalha",
+          "type": "Veneno / dano contínuo",
+          "glyph": "☠",
+          "wait": "60s",
+          "stats": [
+            [
+              "HP",
+              "20.550"
+            ],
+            [
+              "DEF Elemental",
+              "409"
+            ],
+            [
+              "ATQ Elemental",
+              "409"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Taxa de DANO Elemental",
+              "2%"
+            ],
+            [
+              "DANO E. (+)",
+              "6%"
+            ],
+            [
+              "Taxa de DANO Duplo",
+              "2%"
+            ],
+            [
+              "DANO Duplo (+)",
+              "6%"
+            ]
+          ],
+          "base": "Ao usar Pântano Venenoso, usuários inimigos são afligidos com [Estudos de Toxicologia] por 2s e perdem 5% do HP atual a cada segundo. Recarga: 60s.",
+          "levels": [
+            "Reduz o ATQ do usuário inimigo em 10% enquanto sob o efeito de [Estudos de Toxicologia].",
+            "Aumenta o dano causado a todos os inimigos em 15% por 3s após ativar [Estudos de Toxicologia]."
+          ],
+          "bonuses": [
+            "Restaura 20% do HP máximo ao ativar [Estudos de Toxicologia]. Recarga: 45s.",
+            "Concede 100% de RES aos próximos três ataques do alvo após ativar [Estudos de Toxicologia]. Recarga: 45s.",
+            "Reduz as taxas de Acerto Crítico e Fatal do usuário-alvo em 20% por 2s no próximo ataque após ativar [Estudos de Toxicologia]. Recarga: 45s.",
+            "Aumenta a própria Taxa de Esquiva em 10% por 3s após ativar [Estudos de Toxicologia]. Recarga: 45s.",
+            "Aumenta o próprio ATQ Elemental e DEF Elemental em 10% por 2s após ativar [Estudos de Toxicologia]. Recarga: 45s."
+          ],
+          "note": "O texto da segunda opção bônus sobre “RES” foi mantido conforme aparece no print; o significado exato requer confirmação no jogo.",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        },
+        {
+          "id": "solar-2",
+          "name": "Defesa Penetrante",
+          "palace": "Alma do Dragão",
+          "type": "Quebra de defesa / anti-cura",
+          "glyph": "⚔",
+          "wait": "40s",
+          "stats": [
+            [
+              "HP",
+              "82.200"
+            ],
+            [
+              "DEF Elemental",
+              "683"
+            ],
+            [
+              "ATQ Elemental",
+              "64"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Aum. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "Taxa de Acerto Fatal",
+              "2%"
+            ],
+            [
+              "Dano de Acerto Fatal (+)",
+              "6%"
+            ],
+            [
+              "RES ao Choque",
+              "1%"
+            ]
+          ],
+          "base": "Após acertar 5 golpes consecutivos em outro usuário, se o HP dele permanecer acima de 30%, inflige [Quebra de Defesa] por 3s, reduzindo temporariamente seu HP máximo em 20%. O HP restante permanece igual após o término do efeito e o HP máximo é restaurado. Recarga: 40s.",
+          "levels": [
+            "Reduz o dano recebido da mesma classe em 5% enquanto [Quebra de Defesa] estiver ativa.",
+            "Aumenta o dano causado a outras classes em 5% enquanto [Quebra de Defesa] estiver ativa."
+          ],
+          "bonuses": [
+            "Aumenta o dano PvP do usuário em 10% enquanto [Quebra de Defesa] estiver ativa.",
+            "Aumenta temporariamente o HP máximo do usuário em 10% enquanto [Quebra de Defesa] estiver ativa.",
+            "Reduz a recarga em 10s.",
+            "Reduz a cura recebida pelo inimigo em 20% enquanto [Quebra de Defesa] estiver ativa.",
+            "Se um golpe crítico acertar enquanto o HP inimigo estiver acima de 30%, conta como 2 acertos para esta propriedade."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        },
+        {
+          "id": "solar-3",
+          "name": "Assalto Sanguinário",
+          "palace": "Fadas",
+          "type": "Dano explosivo / ofensiva",
+          "glyph": "✦",
+          "wait": "40s",
+          "stats": [
+            [
+              "HP",
+              "123.300"
+            ],
+            [
+              "DEF Elemental",
+              "201"
+            ],
+            [
+              "ATQ Elemental",
+              "166"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Taxa de RES Crítica",
+              "2%"
+            ],
+            [
+              "DANO Elemental (-)",
+              "5%"
+            ],
+            [
+              "Dano de Acerto Fatal (+)",
+              "5%"
+            ],
+            [
+              "Taxa de ATQ Duplo",
+              "2%"
+            ]
+          ],
+          "base": "Ao atacar um usuário inimigo, se o dano causado em 5s não exceder 80% do HP máximo dele, ganha [Frenesi Sanguinário] por 3s, aumentando o dano final em 20%. Recarga: 40s.",
+          "levels": [
+            "Durante [Frenesi Sanguinário], aumenta em 15% as taxas de ativação de Acerto Ignorado, Excelente, Crítico, Fatal, Acerto Duplo e Ataque Duplo.",
+            "Durante [Frenesi Sanguinário], aumenta em 40% os danos de Acerto Ignorado, Excelente, Crítico, Fatal e Duplo, além da penetração de Ataque Duplo."
+          ],
+          "bonuses": [
+            "Durante [Frenesi Sanguinário], aumenta o ATQ em 10%.",
+            "Durante [Frenesi Sanguinário], aumenta o dano de Acerto Fatal em 15%.",
+            "Reduz a recarga em 10s.",
+            "Aumenta a duração de [Frenesi Sanguinário] para 5s.",
+            "Remove a condição de ataque: [Frenesi Sanguinário] ativa em qualquer ataque contra um usuário."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        },
+        {
+          "id": "solar-4",
+          "name": "Desenfreado",
+          "palace": "Donzela Celestial",
+          "type": "Controle / resistência",
+          "glyph": "✧",
+          "wait": "40s",
+          "stats": [
+            [
+              "HP",
+              "133.573"
+            ],
+            [
+              "DEF Elemental",
+              "64"
+            ],
+            [
+              "ATQ Elemental",
+              "201"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Golpe Ignorado",
+              "2%"
+            ],
+            [
+              "DANO Crít. (+)",
+              "5%"
+            ],
+            [
+              "DANO Crítico (-)",
+              "5%"
+            ],
+            [
+              "Taxa de RES E.",
+              "2%"
+            ]
+          ],
+          "base": "Em combate contra outros usuários, a cada 6s de efeitos de Controle acumulados de Atordoar, Imobilizar ou Congelar, ganha 3s de [Desimpedido], aumentando a resistência a Controle em 20% e infligindo [Lento] nos inimigos por 3s, reduzindo o atributo de Redução do Tempo de Espera da Habilidade em 20%. Recarga de ativação: 40s. O tempo de Controle é reiniciado ao sair do combate.",
+          "levels": [
+            "Enquanto [Desimpedido], ataques contra outras classes ignoram as taxas de ativação de Golpe Fatal, Excelente, Crítico, Duplo e Ataque Duplo, e aumentam o dano em 5%.",
+            "Enquanto [Desimpedido], reduz o dano final contra inimigos da mesma classe em 5%."
+          ],
+          "bonuses": [
+            "Ganha +5% de ATQ Elemental enquanto [Desimpedido].",
+            "Ganha +8% de ATQ Elemental enquanto [Desimpedido].",
+            "Reduz em 10s o tempo de espera de ativação.",
+            "O próximo ataque após ativar [Desimpedido] garante um golpe crítico.",
+            "Ativar [Desimpedido] concede uma barreira de 20% do HP máximo por 10s. Recarga: 60s."
+          ],
+          "note": "A descrição da Melhoria Nv.1 usa uma formulação pouco intuitiva no próprio jogo (“ignoram as taxas de ativação”); mantida sem reinterpretar.",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        },
+        {
+          "id": "solar-5",
+          "name": "Ferido, Não Destruído",
+          "palace": "Destino",
+          "type": "Sobrevivência / regeneração",
+          "glyph": "♥",
+          "wait": "45s",
+          "stats": [
+            [
+              "HP",
+              "71.923"
+            ],
+            [
+              "DEF Elemental",
+              "749"
+            ],
+            [
+              "ATQ Elemental",
+              "64"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Red. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "DANO Duplo (-)",
+              "5%"
+            ],
+            [
+              "RES de ATQ Dupla",
+              "5%"
+            ],
+            [
+              "Taxa de Choque",
+              "1%"
+            ]
+          ],
+          "base": "Enquanto estiver em batalha com um jogador, se seu HP permanecer abaixo de 30% por mais de 2s, ganha [Inquebrantável] por 5s, restaurando instantaneamente 15% de HP e, em seguida, 2% de HP a cada segundo. Recarga: 45s.",
+          "levels": [
+            "Aumenta a duração de [Inquebrantável] em 3s.",
+            "Reduz o dano recebido em 10% enquanto [Inquebrantável] estiver ativo."
+          ],
+          "bonuses": [
+            "A recuperação de HP de [Inquebrantável] não é afetada por efeitos de redução de recuperação de HP.",
+            "Aumenta a resistência a crítico em 3% enquanto [Inquebrantável] estiver ativo.",
+            "Reduz a recarga em 15s.",
+            "Dobra a recuperação de HP por segundo de [Inquebrantável].",
+            "Atordoa os inimigos próximos por 1s quando [Inquebrantável] é ativado."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        },
+        {
+          "id": "solar-6",
+          "name": "Sombra Decepada",
+          "palace": "Moyuan",
+          "type": "Defesa reativa / anti-controle",
+          "glyph": "◈",
+          "wait": "—",
+          "stats": [
+            [
+              "HP",
+              "20.550"
+            ],
+            [
+              "DEF Elemental",
+              "338"
+            ],
+            [
+              "ATQ Elemental",
+              "440"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Taxa Crítica",
+              "2%"
+            ],
+            [
+              "DANO Crít. (+)",
+              "6%"
+            ],
+            [
+              "Taxa de ATQ Duplo",
+              "2%"
+            ],
+            [
+              "Penetração de ATQ Dupla",
+              "6%"
+            ]
+          ],
+          "base": "Após usar Sombras Mutáveis em um usuário inimigo, ganha [Separação Sombria] por 2s, aumentando em 25% as resistências a Acerto Excelente, Crítico, Fatal, Ativação Dupla, Acerto Duplo e Acerto Ignorado.",
+          "levels": [
+            "Quando [Separação Sombria] é ativada, a Velocidade de Movimento e a Redução de Dano de Sombras Mutáveis duram 1s a mais.",
+            "Quando [Separação Sombria] é ativada, o alvo também fica aprisionado por 1s, incapaz de se mover ou atacar."
+          ],
+          "bonuses": [
+            "Quando [Separação Sombria] é ativada, o próximo ataque causa 100% de dano de ATQ adicional.",
+            "Quando [Separação Sombria] é ativada, o próximo ataque reduz a opção de Redução de Espera do alvo em 20% por 3s. Recarga: 45s.",
+            "Quando [Separação Sombria] é ativada, seu HP máximo aumenta em 20% por 3s. Recarga: 45s.",
+            "Quando [Separação Sombria] é ativada, fica imune ao próximo efeito de Controle por 3s. Recarga: 45s.",
+            "Quando [Separação Sombria] é ativada, fica imune a todo dano por 2s. Recarga: 120s."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Solar Galaxy"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "name": "Sea Galaxy",
+      "skills": [
+        {
+          "id": "sea-1",
+          "name": "Veneno de Osso Negro",
+          "palace": "Deus da Batalha",
+          "type": "Veneno / dano contínuo",
+          "glyph": "☠",
+          "wait": "30s",
+          "stats": [
+            [
+              "HP",
+              "20.550"
+            ],
+            [
+              "DEF Elemental",
+              "409"
+            ],
+            [
+              "ATQ Elemental",
+              "409"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Taxa de DANO Elemental",
+              "2%"
+            ],
+            [
+              "DANO E. (+)",
+              "6%"
+            ],
+            [
+              "Taxa de DANO Duplo",
+              "2%"
+            ],
+            [
+              "DANO Duplo (+)",
+              "6%"
+            ]
+          ],
+          "base": "Fogo Venenoso aumenta o DANO de Veneno no alvo em 45% por 5s, recarga de 30s.",
+          "levels": [
+            "Fogo Venenoso reduz a cura do alvo em 20% por 2s.",
+            "Fogo Venenoso causa DANO adicional igual a 10% do HP atual do alvo."
+          ],
+          "bonuses": [
+            "Recupera 20% do HP Máx. ao ativar, recarga de 45s.",
+            "Nega os próximos 3 ataques do alvo ao ativar, recarga de 45s.",
+            "Reduz a Taxa de Crit e o DANO de Crit do alvo em 20% por 2s ao ativar, recarga de 45s.",
+            "Aumenta a Taxa de Golpe Verdadeiro em 10% e o DANO de Golpe Verdadeiro em 15% por 3s ao ativar, recarga de 45s.",
+            "Aumenta o ATQ Elemental e a DEF Elemental em 30% por 2s ao ativar, recarga de 45s."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        },
+        {
+          "id": "sea-2",
+          "name": "Maestro",
+          "palace": "Alma do Dragão",
+          "type": "Purificação / suporte",
+          "glyph": "✧",
+          "wait": "20s",
+          "stats": [
+            [
+              "HP",
+              "82.200"
+            ],
+            [
+              "DEF Elemental",
+              "683"
+            ],
+            [
+              "ATQ Elemental",
+              "64"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Aum. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "Taxa de Acerto Fatal",
+              "2%"
+            ],
+            [
+              "Dano de Acerto Fatal (+)",
+              "6%"
+            ],
+            [
+              "RES ao Choque",
+              "1%"
+            ]
+          ],
+          "base": "A cada 20s, remove um Efeito de Status negativo aleatório.",
+          "levels": [
+            "20% de Taxa de remover um Efeito de Status negativo adicional.",
+            "Reduz a Opção de Aumento de DANO do Alvo em 10% por 3s para cada Efeito de Status negativo removido."
+          ],
+          "bonuses": [
+            "Aumenta o próprio ATQ em 10% por 3s na ativação.",
+            "Aumenta a própria DEF em 15% por 3s na ativação.",
+            "Recupera 30% do HP perdido na ativação.",
+            "Aumenta a própria resistência ao Efeito de Controle em 10% por 3s na ativação.",
+            "Se houver mais de 5 Efeitos de Status negativos removíveis, remove 2."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        },
+        {
+          "id": "sea-3",
+          "name": "Pronto para a Ação",
+          "palace": "Fadas",
+          "type": "Resistência a controle",
+          "glyph": "✦",
+          "wait": "50s",
+          "stats": [
+            [
+              "HP",
+              "123.300"
+            ],
+            [
+              "DEF Elemental",
+              "201"
+            ],
+            [
+              "ATQ Elemental",
+              "166"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Taxa de RES Crítica",
+              "2%"
+            ],
+            [
+              "DANO Elemental (-)",
+              "5%"
+            ],
+            [
+              "Dano de Acerto Fatal (+)",
+              "5%"
+            ],
+            [
+              "Taxa de ATQ Duplo",
+              "2%"
+            ]
+          ],
+          "base": "Após ser controlado por 6s, ganhe +20% de Resistência ao Controle e reduza a Espera de Habilidade do alvo em 20% por 3s. Espera: 50s.",
+          "levels": [
+            "Resista ao próximo Efeito de Controle.",
+            "Atordoa o alvo por 1s."
+          ],
+          "bonuses": [
+            "Ao Ativar, ganhe +10% de DEF Elemental por 3s.",
+            "Ao Ativar, ganhe +5% de Redução de DANO PvP por 5s.",
+            "Espera -10s.",
+            "Ao Ativar, reduza a Velocidade de ATQ do alvo em 20% por 3s.",
+            "Requisito de duração de Controle reduzido para 4s."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        },
+        {
+          "id": "sea-4",
+          "name": "Perfurador de Armadura",
+          "palace": "Donzela Celestial",
+          "type": "Ruptura de barreira",
+          "glyph": "⛓",
+          "wait": "Variável",
+          "stats": [
+            [
+              "HP",
+              "133.573"
+            ],
+            [
+              "DEF Elemental",
+              "64"
+            ],
+            [
+              "ATQ Elemental",
+              "201"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Golpe Ignorado",
+              "2%"
+            ],
+            [
+              "DANO Crít. (+)",
+              "5%"
+            ],
+            [
+              "DANO Crítico (-)",
+              "5%"
+            ],
+            [
+              "Taxa de RES E.",
+              "2%"
+            ]
+          ],
+          "base": "Sem Efeitos de Barreira, o DANO causado às Barreiras Inimigas aumenta em 30% (Afeta apenas o DANO às Barreiras).",
+          "levels": [
+            "Enquanto protegido, os ataques têm 10% de chance de esgotar a Barreira do Alvo em 35%, Espera de 60s.",
+            "Enquanto protegido, os ataques têm 10% de chance de causar DANO adicional igual a 5% do HP Máx."
+          ],
+          "bonuses": [
+            "Ao obter uma Barreira, Recupera 10% do HP Máx., Espera de 40s.",
+            "Ao obter uma Barreira, o ATQ Elemental aumenta em 15% por 3s, Espera de 40s.",
+            "Ao quebrar uma Barreira Inimiga, reduz a DEF Elemental deles em 15% por 3s, Espera de 40s.",
+            "Ao obter uma Barreira, a Redução de DANO aumenta em 10% por 3s, Espera de 40s.",
+            "Se o Alvo não estiver protegido, o DANO causado a eles aumenta em 5%."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        },
+        {
+          "id": "sea-5",
+          "name": "Mascote Alborada",
+          "palace": "Destino",
+          "type": "Sobrevivência / retaliação",
+          "glyph": "✺",
+          "wait": "60s",
+          "stats": [
+            [
+              "HP",
+              "71.923"
+            ],
+            [
+              "DEF Elemental",
+              "749"
+            ],
+            [
+              "ATQ Elemental",
+              "64"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Red. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "DANO Duplo (-)",
+              "5%"
+            ],
+            [
+              "RES de ATQ Dupla",
+              "5%"
+            ],
+            [
+              "Taxa de Choque",
+              "1%"
+            ]
+          ],
+          "base": "Ao entrar em batalha, entre no Status de Amanhecer. Após receber DANO igual a 30% do HP máx., 50% de chance de recuperar 10% do HP máx., 50% de chance de causar 10% do HP máx. de DANO no alvo. Ativa 3 vezes, então entra em Espera de 60s.",
+          "levels": [
+            "Reduz o limite de DANO para ativação do Amanhecer de 30% para 25% do HP máx.",
+            "Aumenta os efeitos de recuperação e DANO em 30%."
+          ],
+          "bonuses": [
+            "Aumenta a DEF Elemental em 10% por 3s ao ativar.",
+            "Aumenta o ATQ Elemental em 10% por 3s ao ativar.",
+            "Espera reduzida em 15s.",
+            "Aumenta o DANO PvP em 5% por 5s ao ativar.",
+            "Recuperação de HP e DANO causado ocorrem simultaneamente."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        },
+        {
+          "id": "sea-6",
+          "name": "Dilúvio Venenoso",
+          "palace": "Moyuan",
+          "type": "Veneno / debuff",
+          "glyph": "☣",
+          "wait": "25s",
+          "stats": [
+            [
+              "HP",
+              "20.550"
+            ],
+            [
+              "DEF Elemental",
+              "338"
+            ],
+            [
+              "ATQ Elemental",
+              "440"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Taxa Crítica",
+              "2%"
+            ],
+            [
+              "DANO Crít. (+)",
+              "6%"
+            ],
+            [
+              "Taxa de ATQ Duplo",
+              "2%"
+            ],
+            [
+              "Penetração de ATQ Dupla",
+              "6%"
+            ]
+          ],
+          "base": "Chuva Tóxica inflige 1 acúmulo de Veneno e reduz a Opção de Redução de DANO PVP do alvo em 10% por 2s, 25s de Espera.",
+          "levels": [
+            "Aumenta a Taxa de Esquiva em 10% por 2s após lançar Chuva Tóxica.",
+            "Chuva Tóxica intensifica o Veneno no alvo em 20%."
+          ],
+          "bonuses": [
+            "Causa 200% de DANO de ATQ, 45s de Espera.",
+            "Reduz a Redução de Espera do alvo em 20% por 2s, 45s de Espera.",
+            "Aumenta o HP Máx. em 20% por 3s, 45s de Espera.",
+            "Concede imunidade a Efeitos de Controle por 2s, 80s de Espera.",
+            "O HP permanece inalterado por 2s, 120s de Espera."
+          ],
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Sea Galaxy"
+        }
+      ]
+    }
+  ],
+  "notes": "Atributos são dos palácios; Lv.MAX é prévia. Cinco efeitos bônus correspondem a cinco pontos. Estágio extra não documentado."
+};
+
+</script><script>
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const skill=(name,id)=>({id,name,palace:'',type:'',glyph:'✦',wait:'',stats:[],base:'',levels:[],bonuses:[],extra:false,extraEffect:'',note:'',status:''});
+const defaults=window.ATLAS_SOURCE.galaxies.map(p=>({...p,icon:p.id==='solar'?'☉':'✺',accent:p.id==='solar'?'#e5bd7d':'#87c9df'}));
+let data=structuredClone(defaults),selected=[],mode=3,current='solar',editing=null;
+try{let old=JSON.parse(localStorage.getItem('atlas-v2'));if(old?.data?.length){data=old.data;selected=old.selected||[];mode=old.mode===6?6:3;current=old.current||data[0].id}}catch{}
+const save=()=>{try{localStorage.setItem('atlas-v2',JSON.stringify({data,selected,mode,current}))}catch{}};
+const get=()=>data.find(p=>p.id===current)||data[0], all=()=>data.flatMap(p=>p.skills);
+let timer;function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('toast').style.display='none',3500)}
+function render(){const p=get();current=p.id;document.documentElement.style.setProperty('--accent',p.accent||'#e5bd7d');$('nav').innerHTML=data.map(q=>'<button data-p="'+esc(q.id)+'" class="'+(q.id===current?'active':'')+'"><span>'+esc(q.icon||'✦')+'</span>'+esc(q.name)+'</button>').join('');$('title').textContent=p.name;$('subtitle').textContent=p.skills.length+' habilidades · '+p.skills.filter(s=>s.base).length+' fichas documentadas';$('count').textContent=selected.length+' / '+mode+' selecionadas';document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',+b.dataset.mode===mode));$('slots').innerHTML=Array.from({length:mode},(_,i)=>{let s=all().find(x=>x.id===selected[i]);return '<span class="slot '+(s?'filled':'')+'" title="'+esc(s?.name||'Vaga vazia')+'">'+(s?esc(s.glyph||'✦'):'—')+'</span>'}).join('');$('buildList').innerHTML=selected.length?selected.map(id=>{let s=all().find(x=>x.id===id);if(!s)return '';let g=data.find(p=>p.skills.some(x=>x.id===id));return '<div class="build-entry"><span class="build-glyph">'+esc(s.glyph||'✦')+'</span><div><strong>'+esc(s.name)+'</strong><small>'+esc(g?.name||'')+' · '+esc(s.palace||'')+'</small></div><button class="quiet" data-open="'+esc(id)+'">Ver</button><button class="quiet" data-remove="'+esc(id)+'" aria-label="Remover '+esc(s.name)+'">✕</button></div>'}).join(''):'<p class="build-empty">Selecione habilidades de qualquer constelação para montar e revisar sua build.</p>';let query=$('search').value.trim().toLocaleLowerCase();let list=p.skills.filter(s=>[s.name,s.palace,s.type,s.base,...s.levels,...s.bonuses].some(t=>String(t||'').toLocaleLowerCase().includes(query)));$('total').textContent='('+list.length+')';$('cards').innerHTML=list.map(s=>{let picked=selected.includes(s.id);return '<article class="skill '+(picked?'selected':'')+'"><div class="skill-top"><span class="glyph">'+esc(s.glyph||p.icon||'✦')+'</span><span class="tag">'+esc(s.wait||'Sem recarga registrada')+'</span></div><div class="palace">'+esc(s.palace||'Palácio não registrado')+'</div><h3>'+esc(s.name)+'</h3><div class="type">'+esc(s.type||'')+'</div><p class="summary">'+esc(s.base||'Efeito não registrado.')+'</p><div class="skillmeta"><span>'+s.stats.length+' atributos</span><span>'+s.levels.filter(Boolean).length+' melhorias</span><span>'+s.bonuses.filter(Boolean).length+' bônus</span></div><div class="card-actions"><button class="quiet" data-detail="'+esc(s.id)+'">Ver / editar</button><button class="quiet '+(picked?'active':'')+'" data-pick="'+esc(s.id)+'">'+(picked?'✓ Selecionada':'+ Selecionar')+'</button></div></article>'}).join('')||'<p>Nenhuma habilidade encontrada.</p>';$('note').textContent='Fonte: base fornecida por você. Atributos pertencem aos palácios; Lv.MAX é prévia. Cinco efeitos bônus correspondem a cinco pontos. Estágio adicional ainda não documentado.';save()}
+function openSkill(s){editing=s||null;$('modalTitle').textContent=s?.name||'Nova habilidade';for(let k of ['name','palace','type','wait','base','extraEffect'])$(k).value=s?.[k]||'';$('noteField').value=s?.note||'';$('status').textContent=s?.status||'';$('extra').checked=!!s?.extra;$('stats').innerHTML=Array.from({length:Math.max(8,s?.stats.length||0)},(_,i)=>'<div class="statrow"><input aria-label="Atributo '+(i+1)+'" id="statn'+i+'" value="'+esc(s?.stats[i]?.[0]||'')+'" placeholder="Atributo"><input aria-label="Valor '+(i+1)+'" id="statv'+i+'" value="'+esc(s?.stats[i]?.[1]||'')+'" placeholder="Valor"></div>').join('');$('levels').innerHTML=Array.from({length:Math.max(2,s?.levels.length||0)},(_,i)=>'<label class="level">Melhoria '+(i+1)+'<textarea rows="3" id="lv'+i+'">'+esc(s?.levels[i]||'')+'</textarea></label>').join('');$('bonuses').innerHTML=Array.from({length:Math.max(5,s?.bonuses.length||0)},(_,i)=>'<label class="level">Ponto '+(i+1)+'<textarea rows="3" id="bonus'+i+'">'+esc(s?.bonuses[i]||'')+'</textarea></label>').join('');$('detail').showModal()}
+$('nav').onclick=e=>{let b=e.target.closest('[data-p]');if(b){current=b.dataset.p;$('search').value='';render()}};
+document.querySelector('.modes').onclick=e=>{let b=e.target.closest('[data-mode]');if(!b)return;let n=+b.dataset.mode;if(selected.length>n){toast('Remova habilidades até ficar dentro do novo limite.');return}mode=n;render()};
+$('search').oninput=render;$('resetBuild').onclick=()=>{selected=[];render()};$('cards').onclick=e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.detail)openSkill(all().find(s=>s.id===b.dataset.detail));if(b.dataset.pick){let id=b.dataset.pick;if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<mode)selected.push(id);else return toast('Limite da build atingido. Remova uma habilidade.');render()}};
+$('buildList').onclick=e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.remove){selected=selected.filter(id=>id!==b.dataset.remove);render()}else if(b.dataset.open)openSkill(all().find(s=>s.id===b.dataset.open))};$('addSkill').onclick=()=>openSkill(null);$('close').onclick=$('cancel').onclick=()=>$('detail').close();$('editor').onsubmit=e=>{e.preventDefault();let s=editing||skill('',current+'-'+Date.now());for(let k of ['name','palace','type','wait','base','extraEffect'])s[k]=$(k).value.trim();if(!s.name)return toast('Informe o nome.');s.note=$('noteField').value.trim();s.stats=Array.from($('stats').children,(_,i)=>[$('statn'+i).value.trim(),$('statv'+i).value.trim()]).filter(a=>a.some(Boolean));s.levels=Array.from($('levels').children,(_,i)=>$('lv'+i).value.trim());s.bonuses=Array.from($('bonuses').children,(_,i)=>$('bonus'+i).value.trim());s.extra=$('extra').checked;if(!editing)get().skills.push(s);$('detail').close();render();toast('Ficha salva.')};
+$('exportBtn').onclick=()=>{let b=new Blob([JSON.stringify({title:'Atlas Estelar',section:'Panteão',galaxies:data,selected,mode,notes:window.ATLAS_SOURCE.notes},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='atlas-estelar.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+function normalize(raw){let arr=Array.isArray(raw)?raw:raw.galaxies||raw.data||raw.constelacoes||raw.constellations||raw.panteoes||raw.pantheons;if(!Array.isArray(arr)||!arr.length)throw Error('Estrutura não reconhecida. Exporte um exemplo para conferir o formato.');return arr.map((p,i)=>{let name=p.name||p.nome||p.title||p.titulo,ss=p.skills||p.habilidades;if(!name||!Array.isArray(ss))throw Error('Constelação sem nome ou habilidades.');let id=String(p.id||'import-'+i);return {name:String(name),id,icon:p.icon||(id==='solar'?'☉':'✺'),accent:/^#[0-9a-f]{6}$/i.test(p.accent)?p.accent:id==='sea'?'#87c9df':'#e5bd7d',skills:ss.map((s,j)=>{let sn=s.name||s.nome;if(!sn)throw Error('Habilidade sem nome.');return {...skill(String(sn),String(s.id||id+'-'+j)),...s,name:String(sn),base:String(s.base||s.effect||s.efeito||''),stats:Array.isArray(s.stats)?s.stats:[],levels:Array.isArray(s.levels)?s.levels.map(String):[],bonuses:Array.isArray(s.bonuses)?s.bonuses.map(String):[]}})}})}
+$('importBtn').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let raw=JSON.parse(await e.target.files[0].text()),imported=normalize(raw);if(!confirm('Substituir a base atual pela base importada? Exporte antes para preservar uma cópia.'))return;data=imported;selected=[];current=data[0].id;render();toast('Base importada.')}catch(err){toast('Importação não concluída: '+err.message)}finally{e.target.value=''}};
+render();
+
+
+</script></body></html>
+
+
+
+
