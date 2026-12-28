@@ -10,7 +10,7 @@
 <div class="toolbar"><h2>Habilidades <span id="total"></span></h2><input id="search" type="search" placeholder="Buscar habilidade…" aria-label="Buscar habilidade"><button id="addSkill" class="quiet">+ Habilidade</button></div><section id="cards" class="cards"></section><p id="note" class="notice"></p></main>
 <dialog id="detail"><form id="editor"><div class="dialoghead"><div><span class="eyebrow">FICHA DA HABILIDADE</span><h2 id="modalTitle"></h2></div><button type="button" id="close" class="quiet" aria-label="Fechar">✕</button></div><label>Nome<input id="name" required></label><div class="detailmeta"><label>Palácio<input id="palace"></label><label>Tipo<input id="type"></label><label>Recarga<input id="wait"></label></div><label>Efeito base<textarea id="base" rows="4"></textarea></label><h3>Atributos do palácio</h3><div id="stats"></div><h3>Melhorias</h3><div id="levels"></div><h3>Bônus por ponto</h3><div id="bonuses"></div><label class="check"><input type="checkbox" id="extra"> Estágio adicional ativado na build</label><label>Estágio adicional (não documentado na base)<textarea id="extraEffect" rows="2"></textarea></label><label>Observações / fonte<textarea id="noteField" rows="2"></textarea></label><p id="status" class="sub"></p><div class="actions"><button type="button" class="quiet" id="cancel">Cancelar</button><button type="submit" class="primary">Salvar ficha</button></div></form></dialog><div id="toast" role="status"></div><script>
 window.ATLAS_SOURCE = {
-  "title": "Atlas Estelar",
+  "title": "Atlas Estelar — MU DARK",
   "section": "Panteão",
   "galaxies": [
     {
@@ -402,18 +402,19 @@ window.ATLAS_SOURCE = {
               "6%"
             ]
           ],
-          "base": "Fogo Venenoso aumenta o DANO de Veneno no alvo em 45% por 5s, recarga de 30s.",
+          "base": "Fogo Venenoso aumenta o DANO de Veneno no alvo em 45% por 5s. Recarga: 30s.",
           "levels": [
             "Fogo Venenoso reduz a cura do alvo em 20% por 2s.",
             "Fogo Venenoso causa DANO adicional igual a 10% do HP atual do alvo."
           ],
           "bonuses": [
-            "Recupera 20% do HP Máx. ao ativar, recarga de 45s.",
-            "Nega os próximos 3 ataques do alvo ao ativar, recarga de 45s.",
-            "Reduz a Taxa de Crit e o DANO de Crit do alvo em 20% por 2s ao ativar, recarga de 45s.",
-            "Aumenta a Taxa de Golpe Verdadeiro em 10% e o DANO de Golpe Verdadeiro em 15% por 3s ao ativar, recarga de 45s.",
-            "Aumenta o ATQ Elemental e a DEF Elemental em 30% por 2s ao ativar, recarga de 45s."
+            "Recupera 20% do HP Máx. ao ativar. Recarga: 45s.",
+            "Nega os próximos 3 ataques do alvo ao ativar. Recarga: 45s.",
+            "Reduz a Taxa de Crit e o DANO de Crit do alvo em 20% por 2s ao ativar. Recarga: 45s.",
+            "Aumenta a Taxa de Golpe Verdadeiro em 10% e o DANO de Golpe Verdadeiro em 15% por 3s ao ativar. Recarga: 45s.",
+            "Aumenta o ATQ Elemental e a DEF Elemental em 30% por 2s ao ativar. Recarga: 45s."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         },
@@ -421,8 +422,8 @@ window.ATLAS_SOURCE = {
           "id": "sea-2",
           "name": "Maestro",
           "palace": "Alma do Dragão",
-          "type": "Purificação / suporte",
-          "glyph": "✧",
+          "type": "Remoção de efeitos negativos",
+          "glyph": "✺",
           "wait": "20s",
           "stats": [
             [
@@ -470,6 +471,7 @@ window.ATLAS_SOURCE = {
             "Aumenta a própria resistência ao Efeito de Controle em 10% por 3s na ativação.",
             "Se houver mais de 5 Efeitos de Status negativos removíveis, remove 2."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         },
@@ -478,7 +480,7 @@ window.ATLAS_SOURCE = {
           "name": "Pronto para a Ação",
           "palace": "Fadas",
           "type": "Resistência a controle",
-          "glyph": "✦",
+          "glyph": "🛡",
           "wait": "50s",
           "stats": [
             [
@@ -520,12 +522,13 @@ window.ATLAS_SOURCE = {
             "Atordoa o alvo por 1s."
           ],
           "bonuses": [
-            "Ao Ativar, ganhe +10% de DEF Elemental por 3s.",
-            "Ao Ativar, ganhe +5% de Redução de DANO PvP por 5s.",
+            "Ao ativar, ganhe +10% de DEF Elemental por 3s.",
+            "Ao ativar, ganhe +5% de Redução de DANO PvP por 5s.",
             "Espera -10s.",
-            "Ao Ativar, reduza a Velocidade de ATQ do alvo em 20% por 3s.",
+            "Ao ativar, reduza a Velocidade de ATQ do alvo em 20% por 3s.",
             "Requisito de duração de Controle reduzido para 4s."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         },
@@ -533,9 +536,9 @@ window.ATLAS_SOURCE = {
           "id": "sea-4",
           "name": "Perfurador de Armadura",
           "palace": "Donzela Celestial",
-          "type": "Ruptura de barreira",
+          "type": "Barreira / dano",
           "glyph": "⛓",
-          "wait": "Variável",
+          "wait": "—",
           "stats": [
             [
               "HP",
@@ -570,18 +573,19 @@ window.ATLAS_SOURCE = {
               "2%"
             ]
           ],
-          "base": "Sem Efeitos de Barreira, o DANO causado às Barreiras Inimigas aumenta em 30% (Afeta apenas o DANO às Barreiras).",
+          "base": "Sem Efeitos de Barreira, o DANO causado às Barreiras Inimigas aumenta em 30% (afeta apenas o DANO às Barreiras).",
           "levels": [
-            "Enquanto protegido, os ataques têm 10% de chance de esgotar a Barreira do Alvo em 35%, Espera de 60s.",
+            "Enquanto protegido, os ataques têm 10% de chance de esgotar a Barreira do Alvo em 35%. Espera: 60s.",
             "Enquanto protegido, os ataques têm 10% de chance de causar DANO adicional igual a 5% do HP Máx."
           ],
           "bonuses": [
-            "Ao obter uma Barreira, Recupera 10% do HP Máx., Espera de 40s.",
-            "Ao obter uma Barreira, o ATQ Elemental aumenta em 15% por 3s, Espera de 40s.",
-            "Ao quebrar uma Barreira Inimiga, reduz a DEF Elemental deles em 15% por 3s, Espera de 40s.",
-            "Ao obter uma Barreira, a Redução de DANO aumenta em 10% por 3s, Espera de 40s.",
+            "Ao obter uma Barreira, recupera 10% do HP Máx. Espera: 40s.",
+            "Ao obter uma Barreira, o ATQ Elemental aumenta em 15% por 3s. Espera: 40s.",
+            "Ao quebrar uma Barreira Inimiga, reduz a DEF Elemental deles em 15% por 3s. Espera: 40s.",
+            "Ao obter uma Barreira, a Redução de DANO aumenta em 10% por 3s. Espera: 40s.",
             "Se o Alvo não estiver protegido, o DANO causado a eles aumenta em 5%."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         },
@@ -589,7 +593,7 @@ window.ATLAS_SOURCE = {
           "id": "sea-5",
           "name": "Mascote Alborada",
           "palace": "Destino",
-          "type": "Sobrevivência / retaliação",
+          "type": "Recuperação / dano reativo",
           "glyph": "✺",
           "wait": "60s",
           "stats": [
@@ -638,6 +642,7 @@ window.ATLAS_SOURCE = {
             "Aumenta o DANO PvP em 5% por 5s ao ativar.",
             "Recuperação de HP e DANO causado ocorrem simultaneamente."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         },
@@ -645,8 +650,8 @@ window.ATLAS_SOURCE = {
           "id": "sea-6",
           "name": "Dilúvio Venenoso",
           "palace": "Moyuan",
-          "type": "Veneno / debuff",
-          "glyph": "☣",
+          "type": "Veneno / enfraquecimento",
+          "glyph": "☢",
           "wait": "25s",
           "stats": [
             [
@@ -682,45 +687,412 @@ window.ATLAS_SOURCE = {
               "6%"
             ]
           ],
-          "base": "Chuva Tóxica inflige 1 acúmulo de Veneno e reduz a Opção de Redução de DANO PVP do alvo em 10% por 2s, 25s de Espera.",
+          "base": "Chuva Tóxica inflige 1 acúmulo de Veneno e reduz a Opção de Redução de DANO PvP do alvo em 10% por 2s. Espera: 25s.",
           "levels": [
             "Aumenta a Taxa de Esquiva em 10% por 2s após lançar Chuva Tóxica.",
             "Chuva Tóxica intensifica o Veneno no alvo em 20%."
           ],
           "bonuses": [
-            "Causa 200% de DANO de ATQ, 45s de Espera.",
-            "Reduz a Redução de Espera do alvo em 20% por 2s, 45s de Espera.",
-            "Aumenta o HP Máx. em 20% por 3s, 45s de Espera.",
-            "Concede imunidade a Efeitos de Controle por 2s, 80s de Espera.",
-            "O HP permanece inalterado por 2s, 120s de Espera."
+            "Causa 200% de DANO de ATQ. Espera: 45s.",
+            "Reduz a Redução de Espera do alvo em 20% por 2s. Espera: 45s.",
+            "Aumenta o HP Máx. em 20% por 3s. Espera: 45s.",
+            "Concede imunidade a Efeitos de Controle por 2s. Espera: 80s.",
+            "O HP permanece inalterado por 2s. Espera: 120s."
           ],
+          "note": "",
           "status": "Lv.MAX (prévia dos prints)",
           "galaxy": "Sea Galaxy"
         }
       ]
+    },
+    {
+      "id": "love",
+      "name": "Love Galaxy",
+      "skills": [
+        {
+          "id": "love-1",
+          "name": "Surto de Feitiço",
+          "palace": "Deus da Batalha",
+          "type": "Veneno / ataque",
+          "glyph": "☠",
+          "wait": "45s",
+          "stats": [
+            [
+              "HP",
+              "22.603"
+            ],
+            [
+              "DEF Elemental",
+              "448"
+            ],
+            [
+              "ATQ Elemental",
+              "448"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Aum. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "Golpe Ignorado",
+              "2%"
+            ],
+            [
+              "Taxa Crítica",
+              "2%"
+            ],
+            [
+              "Penetração de ATQ Dupla",
+              "6%"
+            ]
+          ],
+          "base": "ATQ de Veneno Ativo: Taxa de ativação de Chama Venenosa +14%, ATQ +10%. Espera: 45s.",
+          "levels": [
+            "Aplica 1 acúmulo de Veneno ao usar Habilidade.",
+            "DEF do Alvo -20% por 5s ao acertar."
+          ],
+          "bonuses": [
+            "DANO de Habilidade do próximo ATQ +30% após usar Habilidade.",
+            "ATQ Elemental +15% por 2s após usar Habilidade. Espera: 45s.",
+            "10% de chance de reduzir a Velocidade de ATQ do inimigo em 30% por 3s quando atingido por um Usuário. Espera: 45s.",
+            "5% de chance de remover 1 bônus do Alvo ao ATQ. Espera: 10s.",
+            "DANO +10% contra Usuários abaixo de 50% de HP."
+          ],
+          "note": "",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        },
+        {
+          "id": "love-2",
+          "name": "Fortitude Tenaz",
+          "palace": "Alma do Dragão",
+          "type": "Defesa / resistência a controle",
+          "glyph": "◈",
+          "wait": "—",
+          "stats": [
+            [
+              "HP",
+              "90.420"
+            ],
+            [
+              "DEF Elemental",
+              "749"
+            ],
+            [
+              "ATQ Elemental",
+              "70"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Red. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "DANO Crítico (-)",
+              "6%"
+            ],
+            [
+              "DANO Elemental (-)",
+              "6%"
+            ],
+            [
+              "RES de ATQ Dupla",
+              "6%"
+            ]
+          ],
+          "base": "Reduz a duração do Controle da mesma Classe em 20%.",
+          "levels": [
+            "Aumenta a redução do Controle em 10%.",
+            "Concede 10% de chance de se tornar imune ao Controle da mesma Classe por 2s. Espera: 30s."
+          ],
+          "bonuses": [
+            "Aumenta a DEF Elemental em 15%.",
+            "Aumenta o HP Máx. em 5% por 5s quando atacado. Espera: 45s.",
+            "Aumenta a Redução de DANO em 30% por 3s quando o HP estiver abaixo de 50%. Espera: 45s.",
+            "10% de chance de restaurar 5% do HP Máx. quando atacado pela mesma Classe. Espera: 30s.",
+            "Reduz o DANO recebido da mesma Classe em 3%."
+          ],
+          "note": "",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        },
+        {
+          "id": "love-3",
+          "name": "Mestre Artesão",
+          "palace": "Fadas",
+          "type": "Marcação / resistência / bônus",
+          "glyph": "✧",
+          "wait": "30s",
+          "stats": [
+            [
+              "HP",
+              "135.630"
+            ],
+            [
+              "DEF Elemental",
+              "220"
+            ],
+            [
+              "ATQ Elemental",
+              "182"
+            ],
+            [
+              "Reduz. DANO em Área",
+              "20%"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Taxa de DANO Duplo",
+              "2%"
+            ],
+            [
+              "DANO Duplo (+)",
+              "6%"
+            ],
+            [
+              "Poder de DEF",
+              "200"
+            ]
+          ],
+          "base": "Ao entrar em batalha, cada Habilidade lançada concede 1 Marcação. Com 3 Marcações, ganha o Efeito <Excellent>: aumenta Resistência a Crítico, Excelente e Fatal em 17% por 5s. Espera: 30s.",
+          "levels": [
+            "Ao ativar, ganha 10% de Redução de DANO por 5s.",
+            "Ao ativar, 30% de chance de restaurar 5% do HP Máx."
+          ],
+          "bonuses": [
+            "<Excellent> concede 10% de Velocidade de ATQ por 5s.",
+            "Após <Excellent> ativar, seu próximo ataque tem 20% de chance de causar 2× de DANO.",
+            "<Excellent> aumenta o ATQ do Personagem em 5% por 5s.",
+            "Duração aumentada para 7s.",
+            "Marcações necessárias reduzidas em 1."
+          ],
+          "note": "O jogo apresenta o marcador <Excellent> entre sinais angulares; mantido como texto literal.",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        },
+        {
+          "id": "love-4",
+          "name": "Conquista Triunfante",
+          "palace": "Donzela Celestial",
+          "type": "Bloqueio de efeitos ofensivos / PvP",
+          "glyph": "⚔",
+          "wait": "30s",
+          "stats": [
+            [
+              "HP",
+              "146.928"
+            ],
+            [
+              "DEF Elemental",
+              "70"
+            ],
+            [
+              "ATQ Elemental",
+              "220"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Red. DANO de Habilidade",
+              "15%"
+            ],
+            [
+              "Taxa de RES E.",
+              "2%"
+            ],
+            [
+              "DANO Duplo (-)",
+              "6%"
+            ],
+            [
+              "Taxa de Choque",
+              "1,5%"
+            ]
+          ],
+          "base": "Ao causar DANO a outras Classes (sub-Classes contam como próprias), há uma taxa de 35% de anular a ativação de efeitos de Ignorar/Excelente/Crítico/Fatal/Duplo/Ataque Duplo nos próximos 3 ataques do alvo, durante 3s. Espera: 30s.",
+          "levels": [
+            "Aumenta DANO a outras Classes em 5%.",
+            "Aumenta a Redução de DANO PvP próprio em 10%."
+          ],
+          "bonuses": [
+            "Na ativação, aumenta a DEF Elemental em 10% por 3s.",
+            "Na ativação, restaura 5% do HP Máximo.",
+            "Aumenta a Taxa de ativação em 10%.",
+            "Aumenta a duração para 5s.",
+            "Na ativação, reduz a Velocidade de ATQ do Alvo em 20% por 3s."
+          ],
+          "note": "",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        },
+        {
+          "id": "love-5",
+          "name": "Infiltração Profunda",
+          "palace": "Destino",
+          "type": "Furtividade / defesa",
+          "glyph": "◉",
+          "wait": "45s",
+          "stats": [
+            [
+              "HP",
+              "79.113"
+            ],
+            [
+              "DEF Elemental",
+              "824"
+            ],
+            [
+              "ATQ Elemental",
+              "70"
+            ],
+            [
+              "Reduz. DANO em Área",
+              "20%"
+            ],
+            [
+              "Diminuir DANO",
+              "3%"
+            ],
+            [
+              "Red. DANO de Habilidade",
+              "18%"
+            ],
+            [
+              "Taxa de RES Crítica",
+              "2%"
+            ],
+            [
+              "RES Ignorada por Golpe",
+              "1,5%"
+            ]
+          ],
+          "base": "Ao receber DANO, concede 40% de chance de entrar em Furtividade durante 3s. Enquanto em Furtividade, torna-se imune a efeitos de Controle (Atordoar, Congelar), ganha 28% de Redução de DANO e se aplica uma Espera de 45s.",
+          "levels": [
+            "Duração da Furtividade aumentada para 5s.",
+            "Taxa de ativação da Furtividade +10%."
+          ],
+          "bonuses": [
+            "+5% de Resistência a Golpe Crítico enquanto em Furtividade, durante 3s.",
+            "+10% de Resistência a Golpe Crítico enquanto em Furtividade, durante 3s.",
+            "+10% de DEF enquanto em Furtividade, durante 3s.",
+            "Espera -5s.",
+            "Ao sair da Furtividade, recupera 10% do HP Máx. com 50% de chance."
+          ],
+          "note": "",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        },
+        {
+          "id": "love-6",
+          "name": "Medo Infinito",
+          "palace": "Moyuan",
+          "type": "Controle / dano / evasão",
+          "glyph": "☽",
+          "wait": "45s",
+          "stats": [
+            [
+              "HP",
+              "22.603"
+            ],
+            [
+              "DEF Elemental",
+              "371"
+            ],
+            [
+              "ATQ Elemental",
+              "483"
+            ],
+            [
+              "Aumentar DANO",
+              "3%"
+            ],
+            [
+              "Aum. DANO de Habilidade",
+              "18%"
+            ],
+            [
+              "DANO Crít. (+)",
+              "6%"
+            ],
+            [
+              "Taxa de Acerto Fatal",
+              "2%"
+            ],
+            [
+              "DANO Duplo (+)",
+              "6%"
+            ]
+          ],
+          "base": "Golpe Vodu concede 1 ataque adicional e tem 28% de chance de atordoar o alvo por 2s. Recarga: 45s.",
+          "levels": [
+            "Ataques causam DANO adicional igual a 10% do seu HP Máx.",
+            "Ativa Chama Venenosa: restaura 10% do seu HP Máx."
+          ],
+          "bonuses": [
+            "Ao ativar a Habilidade, aumenta o ATQ em 10% por 5s. Recarga: 45s.",
+            "Ao ativar a Habilidade, concede [Voo do Dragão]: aumenta a Evasão em 30% por 5s. Recarga: 45s.",
+            "Evasão bem-sucedida durante [Voo do Dragão] restaura 5% do HP Máx.; ativa 1 vez.",
+            "Quando o HP estiver abaixo de 50%, aumenta o DANO de Golpe Crítico em 30% por 5s. Recarga: 30s.",
+            "A cada 10% de HP perdido, aumenta a reflexão de DANO em 3% e a recuperação de HP em 5%."
+          ],
+          "note": "",
+          "status": "Lv.MAX (prévia dos prints)",
+          "galaxy": "Love Galaxy"
+        }
+      ]
     }
   ],
-  "notes": "Atributos são dos palácios; Lv.MAX é prévia. Cinco efeitos bônus correspondem a cinco pontos. Estágio extra não documentado."
+  "notes": [
+    "Todos os efeitos representam Lv.MAX como visualização, não confirmação de desbloqueio.",
+    "Os cinco bônus são os cinco pontos da habilidade; duas melhorias são recursos separados.",
+    "O sexto estágio extra depende de regras futuras e não foi inventado.",
+    "Propriedades dos Palácios são específicas à galáxia e podem variar para palácios de mesmo nome."
+  ]
 };
-
 </script><script>
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const skill=(name,id)=>({id,name,palace:'',type:'',glyph:'✦',wait:'',stats:[],base:'',levels:[],bonuses:[],extra:false,extraEffect:'',note:'',status:''});
-const defaults=window.ATLAS_SOURCE.galaxies.map(p=>({...p,icon:p.id==='solar'?'☉':'✺',accent:p.id==='solar'?'#e5bd7d':'#87c9df'}));
+const palette=id=>id==='solar'?{icon:'☉',accent:'#e5bd7d'}:id==='sea'?{icon:'✺',accent:'#87c9df'}:id==='love'?{icon:'♥',accent:'#e8a0b7'}:{icon:'✦',accent:'#e5bd7d'};
+const defaults=window.ATLAS_SOURCE.galaxies.map(p=>({...p,...palette(p.id)}));
+const legacyChanges={"sea-1":{"base":"Fogo Venenoso aumenta o DANO de Veneno no alvo em 45% por 5s, recarga de 30s.","bonuses":["Recupera 20% do HP Máx. ao ativar, recarga de 45s.","Nega os próximos 3 ataques do alvo ao ativar, recarga de 45s.","Reduz a Taxa de Crit e o DANO de Crit do alvo em 20% por 2s ao ativar, recarga de 45s.","Aumenta a Taxa de Golpe Verdadeiro em 10% e o DANO de Golpe Verdadeiro em 15% por 3s ao ativar, recarga de 45s.","Aumenta o ATQ Elemental e a DEF Elemental em 30% por 2s ao ativar, recarga de 45s."],"note":null},"sea-2":{"type":"Purificação / suporte","glyph":"✧","note":null},"sea-3":{"glyph":"✦","bonuses":["Ao Ativar, ganhe +10% de DEF Elemental por 3s.","Ao Ativar, ganhe +5% de Redução de DANO PvP por 5s.","Espera -10s.","Ao Ativar, reduza a Velocidade de ATQ do alvo em 20% por 3s.","Requisito de duração de Controle reduzido para 4s."],"note":null},"sea-4":{"type":"Ruptura de barreira","wait":"Variável","base":"Sem Efeitos de Barreira, o DANO causado às Barreiras Inimigas aumenta em 30% (Afeta apenas o DANO às Barreiras).","levels":["Enquanto protegido, os ataques têm 10% de chance de esgotar a Barreira do Alvo em 35%, Espera de 60s.","Enquanto protegido, os ataques têm 10% de chance de causar DANO adicional igual a 5% do HP Máx."],"bonuses":["Ao obter uma Barreira, Recupera 10% do HP Máx., Espera de 40s.","Ao obter uma Barreira, o ATQ Elemental aumenta em 15% por 3s, Espera de 40s.","Ao quebrar uma Barreira Inimiga, reduz a DEF Elemental deles em 15% por 3s, Espera de 40s.","Ao obter uma Barreira, a Redução de DANO aumenta em 10% por 3s, Espera de 40s.","Se o Alvo não estiver protegido, o DANO causado a eles aumenta em 5%."],"note":null},"sea-5":{"type":"Sobrevivência / retaliação","note":null},"sea-6":{"type":"Veneno / debuff","glyph":"☣","base":"Chuva Tóxica inflige 1 acúmulo de Veneno e reduz a Opção de Redução de DANO PVP do alvo em 10% por 2s, 25s de Espera.","bonuses":["Causa 200% de DANO de ATQ, 45s de Espera.","Reduz a Redução de Espera do alvo em 20% por 2s, 45s de Espera.","Aumenta o HP Máx. em 20% por 3s, 45s de Espera.","Concede imunidade a Efeitos de Controle por 2s, 80s de Espera.","O HP permanece inalterado por 2s, 120s de Espera."],"note":null}};
+function migrate(saved){
+ const merged=structuredClone(defaults);
+ for(const p of saved){const current=merged.find(x=>x.id===p.id);if(!current){merged.push(p);continue}
+  for(const s of p.skills||[]){const idx=current.skills.findIndex(x=>x.id===s.id);if(idx<0){current.skills.push(s);continue}
+   const fresh=current.skills[idx], result={...fresh};const changes=legacyChanges[s.id]||{};
+   for(const [k,v] of Object.entries(s)){if(Object.prototype.hasOwnProperty.call(changes,k)&&JSON.stringify(v)===JSON.stringify(changes[k]))continue;result[k]=v}
+   current.skills[idx]=result;
+  }
+  if(p.name!==current.name)current.name=p.name;
+ }
+ return merged;
+}
 let data=structuredClone(defaults),selected=[],mode=3,current='solar',editing=null;
-try{let old=JSON.parse(localStorage.getItem('atlas-v2'));if(old?.data?.length){data=old.data;selected=old.selected||[];mode=old.mode===6?6:3;current=old.current||data[0].id}}catch{}
-const save=()=>{try{localStorage.setItem('atlas-v2',JSON.stringify({data,selected,mode,current}))}catch{}};
+try{let stored=localStorage.getItem('atlas-v3'),old=JSON.parse(stored||localStorage.getItem('atlas-v2'));if(old?.data?.length){data=stored?old.data:migrate(old.data);mode=old.mode===6?6:3;selected=(old.selected||[]).filter(id=>data.some(p=>p.skills.some(s=>s.id===id))).slice(0,mode);current=old.current||data[0].id}}catch{}
+const save=()=>{try{localStorage.setItem('atlas-v3',JSON.stringify({data,selected,mode,current}))}catch{}};
 const get=()=>data.find(p=>p.id===current)||data[0], all=()=>data.flatMap(p=>p.skills);
 let timer;function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(timer);timer=setTimeout(()=>$('toast').style.display='none',3500)}
-function render(){const p=get();current=p.id;document.documentElement.style.setProperty('--accent',p.accent||'#e5bd7d');$('nav').innerHTML=data.map(q=>'<button data-p="'+esc(q.id)+'" class="'+(q.id===current?'active':'')+'"><span>'+esc(q.icon||'✦')+'</span>'+esc(q.name)+'</button>').join('');$('title').textContent=p.name;$('subtitle').textContent=p.skills.length+' habilidades · '+p.skills.filter(s=>s.base).length+' fichas documentadas';$('count').textContent=selected.length+' / '+mode+' selecionadas';document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',+b.dataset.mode===mode));$('slots').innerHTML=Array.from({length:mode},(_,i)=>{let s=all().find(x=>x.id===selected[i]);return '<span class="slot '+(s?'filled':'')+'" title="'+esc(s?.name||'Vaga vazia')+'">'+(s?esc(s.glyph||'✦'):'—')+'</span>'}).join('');$('buildList').innerHTML=selected.length?selected.map(id=>{let s=all().find(x=>x.id===id);if(!s)return '';let g=data.find(p=>p.skills.some(x=>x.id===id));return '<div class="build-entry"><span class="build-glyph">'+esc(s.glyph||'✦')+'</span><div><strong>'+esc(s.name)+'</strong><small>'+esc(g?.name||'')+' · '+esc(s.palace||'')+'</small></div><button class="quiet" data-open="'+esc(id)+'">Ver</button><button class="quiet" data-remove="'+esc(id)+'" aria-label="Remover '+esc(s.name)+'">✕</button></div>'}).join(''):'<p class="build-empty">Selecione habilidades de qualquer constelação para montar e revisar sua build.</p>';let query=$('search').value.trim().toLocaleLowerCase();let list=p.skills.filter(s=>[s.name,s.palace,s.type,s.base,...s.levels,...s.bonuses].some(t=>String(t||'').toLocaleLowerCase().includes(query)));$('total').textContent='('+list.length+')';$('cards').innerHTML=list.map(s=>{let picked=selected.includes(s.id);return '<article class="skill '+(picked?'selected':'')+'"><div class="skill-top"><span class="glyph">'+esc(s.glyph||p.icon||'✦')+'</span><span class="tag">'+esc(s.wait||'Sem recarga registrada')+'</span></div><div class="palace">'+esc(s.palace||'Palácio não registrado')+'</div><h3>'+esc(s.name)+'</h3><div class="type">'+esc(s.type||'')+'</div><p class="summary">'+esc(s.base||'Efeito não registrado.')+'</p><div class="skillmeta"><span>'+s.stats.length+' atributos</span><span>'+s.levels.filter(Boolean).length+' melhorias</span><span>'+s.bonuses.filter(Boolean).length+' bônus</span></div><div class="card-actions"><button class="quiet" data-detail="'+esc(s.id)+'">Ver / editar</button><button class="quiet '+(picked?'active':'')+'" data-pick="'+esc(s.id)+'">'+(picked?'✓ Selecionada':'+ Selecionar')+'</button></div></article>'}).join('')||'<p>Nenhuma habilidade encontrada.</p>';$('note').textContent='Fonte: base fornecida por você. Atributos pertencem aos palácios; Lv.MAX é prévia. Cinco efeitos bônus correspondem a cinco pontos. Estágio adicional ainda não documentado.';save()}
+function render(){const p=get();current=p.id;document.documentElement.style.setProperty('--accent',p.accent||'#e5bd7d');$('nav').innerHTML=data.map(q=>'<button data-p="'+esc(q.id)+'" class="'+(q.id===current?'active':'')+'"><span>'+esc(q.icon||'✦')+'</span>'+esc(q.name)+'</button>').join('');$('title').textContent=p.name;$('subtitle').textContent=p.skills.length+' habilidades · '+p.skills.filter(s=>s.base).length+' fichas documentadas';$('count').textContent=selected.length+' / '+mode+' selecionadas';document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',+b.dataset.mode===mode));$('slots').innerHTML=Array.from({length:mode},(_,i)=>{let s=all().find(x=>x.id===selected[i]);return '<span class="slot '+(s?'filled':'')+'" title="'+esc(s?.name||'Vaga vazia')+'">'+(s?esc(s.glyph||'✦'):'—')+'</span>'}).join('');$('buildList').innerHTML=selected.length?selected.map(id=>{let s=all().find(x=>x.id===id);if(!s)return '';let g=data.find(p=>p.skills.some(x=>x.id===id));return '<div class="build-entry"><span class="build-glyph">'+esc(s.glyph||'✦')+'</span><div><strong>'+esc(s.name)+'</strong><small>'+esc(g?.name||'')+' · '+esc(s.palace||'')+'</small></div><button class="quiet" data-open="'+esc(id)+'">Ver</button><button class="quiet" data-remove="'+esc(id)+'" aria-label="Remover '+esc(s.name)+'">✕</button></div>'}).join(''):'<p class="build-empty">Selecione habilidades de qualquer constelação para montar e revisar sua build.</p>';let query=$('search').value.trim().toLocaleLowerCase();let list=p.skills.filter(s=>[s.name,s.palace,s.type,s.base,...s.levels,...s.bonuses].some(t=>String(t||'').toLocaleLowerCase().includes(query)));$('total').textContent='('+list.length+')';$('cards').innerHTML=list.map(s=>{let picked=selected.includes(s.id);return '<article class="skill '+(picked?'selected':'')+'"><div class="skill-top"><span class="glyph">'+esc(s.glyph||p.icon||'✦')+'</span><span class="tag">'+esc(s.wait||'Sem recarga registrada')+'</span></div><div class="palace">'+esc(s.palace||'Palácio não registrado')+'</div><h3>'+esc(s.name)+'</h3><div class="type">'+esc(s.type||'')+'</div><p class="summary">'+esc(s.base||'Efeito não registrado.')+'</p><div class="skillmeta"><span>'+s.stats.length+' atributos</span><span>'+s.levels.filter(Boolean).length+' melhorias</span><span>'+s.bonuses.filter(Boolean).length+' bônus</span></div><div class="card-actions"><button class="quiet" data-detail="'+esc(s.id)+'">Ver / editar</button><button class="quiet '+(picked?'active':'')+'" data-pick="'+esc(s.id)+'">'+(picked?'✓ Selecionada':'+ Selecionar')+'</button></div></article>'}).join('')||'<p>Nenhuma habilidade encontrada.</p>';$('note').textContent='Fonte: base fornecida por você. Lv.MAX é prévia; os atributos dos palácios variam entre galáxias. Cinco efeitos bônus correspondem a cinco pontos, e duas melhorias são recursos separados. Estágio adicional ainda não documentado.';save()}
 function openSkill(s){editing=s||null;$('modalTitle').textContent=s?.name||'Nova habilidade';for(let k of ['name','palace','type','wait','base','extraEffect'])$(k).value=s?.[k]||'';$('noteField').value=s?.note||'';$('status').textContent=s?.status||'';$('extra').checked=!!s?.extra;$('stats').innerHTML=Array.from({length:Math.max(8,s?.stats.length||0)},(_,i)=>'<div class="statrow"><input aria-label="Atributo '+(i+1)+'" id="statn'+i+'" value="'+esc(s?.stats[i]?.[0]||'')+'" placeholder="Atributo"><input aria-label="Valor '+(i+1)+'" id="statv'+i+'" value="'+esc(s?.stats[i]?.[1]||'')+'" placeholder="Valor"></div>').join('');$('levels').innerHTML=Array.from({length:Math.max(2,s?.levels.length||0)},(_,i)=>'<label class="level">Melhoria '+(i+1)+'<textarea rows="3" id="lv'+i+'">'+esc(s?.levels[i]||'')+'</textarea></label>').join('');$('bonuses').innerHTML=Array.from({length:Math.max(5,s?.bonuses.length||0)},(_,i)=>'<label class="level">Ponto '+(i+1)+'<textarea rows="3" id="bonus'+i+'">'+esc(s?.bonuses[i]||'')+'</textarea></label>').join('');$('detail').showModal()}
 $('nav').onclick=e=>{let b=e.target.closest('[data-p]');if(b){current=b.dataset.p;$('search').value='';render()}};
 document.querySelector('.modes').onclick=e=>{let b=e.target.closest('[data-mode]');if(!b)return;let n=+b.dataset.mode;if(selected.length>n){toast('Remova habilidades até ficar dentro do novo limite.');return}mode=n;render()};
 $('search').oninput=render;$('resetBuild').onclick=()=>{selected=[];render()};$('cards').onclick=e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.detail)openSkill(all().find(s=>s.id===b.dataset.detail));if(b.dataset.pick){let id=b.dataset.pick;if(selected.includes(id))selected=selected.filter(x=>x!==id);else if(selected.length<mode)selected.push(id);else return toast('Limite da build atingido. Remova uma habilidade.');render()}};
 $('buildList').onclick=e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.remove){selected=selected.filter(id=>id!==b.dataset.remove);render()}else if(b.dataset.open)openSkill(all().find(s=>s.id===b.dataset.open))};$('addSkill').onclick=()=>openSkill(null);$('close').onclick=$('cancel').onclick=()=>$('detail').close();$('editor').onsubmit=e=>{e.preventDefault();let s=editing||skill('',current+'-'+Date.now());for(let k of ['name','palace','type','wait','base','extraEffect'])s[k]=$(k).value.trim();if(!s.name)return toast('Informe o nome.');s.note=$('noteField').value.trim();s.stats=Array.from($('stats').children,(_,i)=>[$('statn'+i).value.trim(),$('statv'+i).value.trim()]).filter(a=>a.some(Boolean));s.levels=Array.from($('levels').children,(_,i)=>$('lv'+i).value.trim());s.bonuses=Array.from($('bonuses').children,(_,i)=>$('bonus'+i).value.trim());s.extra=$('extra').checked;if(!editing)get().skills.push(s);$('detail').close();render();toast('Ficha salva.')};
 $('exportBtn').onclick=()=>{let b=new Blob([JSON.stringify({title:'Atlas Estelar',section:'Panteão',galaxies:data,selected,mode,notes:window.ATLAS_SOURCE.notes},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='atlas-estelar.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
-function normalize(raw){let arr=Array.isArray(raw)?raw:raw.galaxies||raw.data||raw.constelacoes||raw.constellations||raw.panteoes||raw.pantheons;if(!Array.isArray(arr)||!arr.length)throw Error('Estrutura não reconhecida. Exporte um exemplo para conferir o formato.');return arr.map((p,i)=>{let name=p.name||p.nome||p.title||p.titulo,ss=p.skills||p.habilidades;if(!name||!Array.isArray(ss))throw Error('Constelação sem nome ou habilidades.');let id=String(p.id||'import-'+i);return {name:String(name),id,icon:p.icon||(id==='solar'?'☉':'✺'),accent:/^#[0-9a-f]{6}$/i.test(p.accent)?p.accent:id==='sea'?'#87c9df':'#e5bd7d',skills:ss.map((s,j)=>{let sn=s.name||s.nome;if(!sn)throw Error('Habilidade sem nome.');return {...skill(String(sn),String(s.id||id+'-'+j)),...s,name:String(sn),base:String(s.base||s.effect||s.efeito||''),stats:Array.isArray(s.stats)?s.stats:[],levels:Array.isArray(s.levels)?s.levels.map(String):[],bonuses:Array.isArray(s.bonuses)?s.bonuses.map(String):[]}})}})}
+function normalize(raw){let arr=Array.isArray(raw)?raw:raw.galaxies||raw.data||raw.constelacoes||raw.constellations||raw.panteoes||raw.pantheons;if(!Array.isArray(arr)||!arr.length)throw Error('Estrutura não reconhecida. Exporte um exemplo para conferir o formato.');return arr.map((p,i)=>{let name=p.name||p.nome||p.title||p.titulo,ss=p.skills||p.habilidades;if(!name||!Array.isArray(ss))throw Error('Constelação sem nome ou habilidades.');let id=String(p.id||'import-'+i);return {name:String(name),id,icon:p.icon||palette(id).icon,accent:/^#[0-9a-f]{6}$/i.test(p.accent)?p.accent:palette(id).accent,skills:ss.map((s,j)=>{let sn=s.name||s.nome;if(!sn)throw Error('Habilidade sem nome.');return {...skill(String(sn),String(s.id||id+'-'+j)),...s,name:String(sn),base:String(s.base||s.effect||s.efeito||''),stats:Array.isArray(s.stats)?s.stats:[],levels:Array.isArray(s.levels)?s.levels.map(String):[],bonuses:Array.isArray(s.bonuses)?s.bonuses.map(String):[]}})}})}
 $('importBtn').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let raw=JSON.parse(await e.target.files[0].text()),imported=normalize(raw);if(!confirm('Substituir a base atual pela base importada? Exporte antes para preservar uma cópia.'))return;data=imported;selected=[];current=data[0].id;render();toast('Base importada.')}catch(err){toast('Importação não concluída: '+err.message)}finally{e.target.value=''}};
 render();
 
